@@ -45,7 +45,7 @@ Android doesn't let apps change these settings on their own, so you grant `WRITE
 - `adb_enabled`
 - `adb_wifi_enabled` (turned off with the others, and back on if it was on before)
 
-The code that does this is in [DevSettings.kt](app/src/main/java/io/github/hasanalqaisi/devtile/DevSettings.kt).
+The code that does this is in [SystemDevSettings.kt](app/src/main/java/io/github/hasanalqaisi/devtile/data/SystemDevSettings.kt).
 
 To take the permission back:
 
